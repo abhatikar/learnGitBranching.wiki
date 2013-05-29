@@ -1,6 +1,6 @@
 Welcome to the learnGitBranching wiki! New here? Check out the [http://pcottle.github.com/learnGitBranching/?demo demo] to see what this is all about. Want to mess around and see what's possible? Try the [http://pcottle.github.com/learnGitBranching/?NODEMO sandbox] and use <tt>show commands</tt> to see how you can bend the world with your will.
 
-== Commandline Interface ==
+== Command Line Interface ==
 learnGitBranching uses a command line interface with a visual branch diagram and expects you to know basic git commands. If you're trying to get familiar with git, have a look at [http://try.github.io/ try git] instead, then come back when you're ready to learn branching.
 
 === Git Commands ===
@@ -16,6 +16,8 @@ List of supported git commands:
 * <tt>[[git rebase]]</tt>
 * <tt>[[git reset]]</tt>
 * <tt>[[git revert]]</tt>
+
+For more detailed information on how git commands are interpreted, see the [https://github.com/pcottle/learnGitBranching/blob/master/src/js/git/commands.js source code].
 
 === Other Commands ===
 For the purposes of the interactive learning environment, some additional commands are supported that are not normally supported in a command line environment. Most commands are specific to the environment you are currently in. None of the commands affect the number of commands used when solving levels.
