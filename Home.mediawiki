@@ -1,7 +1,7 @@
-Welcome to the learnGitBranching wiki! New here? Check out the [http://pcottle.github.com/learnGitBranching/?demo demo] to see what this is all about. Want to mess around and see what's possible? Try the [http://pcottle.github.com/learnGitBranching/?NODEMO sandbox] and use `show commands` to see how you can bend the world with your will.
+Welcome to the learnGitBranching wiki! New here? Check out the [http://pcottle.github.com/learnGitBranching/?demo demo] to see what this is all about. Want to mess around and see what's possible? Try the [http://pcottle.github.com/learnGitBranching/?NODEMO sandbox] and use <tt>show commands</tt> to see how you can bend the world with your will.
 
-## Commandline Interface
+== Commandline Interface ==
 learnGitBranching uses a command line interface with a visual branch diagram and expects you to know basic git commands. If you're trying to get familiar with git, have a look at [http://try.github.io/ try git] instead, then come back when you're ready to learn branching.
 
-### Git Commands
-Not all git commands are supported, and those that are may only be partially supported. The focus of the project is on learning branching in git, so some things are intentionally not supported (e.g. `git add`, `git rm`, `git mv`, etc).
+=== Git Commands ===
+Not all git commands are supported, and those that are may only be partially supported. The focus of the project is on learning branching in git, so some things are intentionally not supported (e.g. <tt>git add</tt>, <tt>git rm</tt>, <tt>git mv</tt>, etc).
