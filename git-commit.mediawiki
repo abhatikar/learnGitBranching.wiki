@@ -1,0 +1,5 @@
+Syntax: <tt>git commit [--amend]</tt>
+
+There is no reason to use <tt>-a</tt> since there is no concept of a working directory. You can specify <tt>-m</tt> and provide a message, but currently there is no reason to do so - simply running <tt>git commit</tt> is sufficient to create a commit.
+
+See the [https://www.kernel.org/pub/software/scm/git/docs/git-commit.html official command reference] for actual git environments.
