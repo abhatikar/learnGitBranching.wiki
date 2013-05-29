@@ -4,4 +4,51 @@ Welcome to the learnGitBranching wiki! New here? Check out the [http://pcottle.g
 learnGitBranching uses a command line interface with a visual branch diagram and expects you to know basic git commands. If you're trying to get familiar with git, have a look at [http://try.github.io/ try git] instead, then come back when you're ready to learn branching.
 
 === Git Commands ===
-Not all git commands are supported, and those that are may only be partially supported. The focus of the project is on learning branching in git, so some things are intentionally not supported (e.g. <tt>git add</tt>, <tt>git rm</tt>, <tt>git mv</tt>, etc).
+When solving levels, git commands are the only commands that count toward your number of commands used. Not all git commands are supported, though, and those that are may only be partially supported. The focus of the project is on learning branching in git, so some things are intentionally not supported (e.g. <tt>git add</tt>, <tt>git rm</tt>, <tt>git mv</tt>, etc). Check the wiki page for a git command to see which aspects of it are supported.
+
+List of supported git commands:
+* <tt>[[git branch]]</tt>
+* <tt>[[git checkout]]</tt>
+* <tt>[[git cherry-pick]]</tt>
+* <tt>[[git commit]]</tt>
+* <tt>[[git log]]</tt>
+* <tt>[[git merge]]</tt>
+* <tt>[[git rebase]]</tt>
+* <tt>[[git reset]]</tt>
+* <tt>[[git revert]]</tt>
+
+=== Other Commands ===
+For the purposes of the interactive learning environment, some additional commands are supported that are not normally supported in a command line environment. Most commands are specific to the environment you are currently in. None of the commands affect the number of commands used when solving levels.
+
+Usable anywhere:
+* <tt>reset</tt> - revert the environment to the start of the level or initial sandbox
+* <tt>clear</tt> - clear command line window
+* <tt>level</tt> - load a specific level if you know the abbreviated name
+* <tt>levels</tt> - open a dialog showing inbuilt levels to select from
+* <tt>undo</tt> - go back to the previous state of the level or sandbox
+
+Specific to [[Levels]]:
+* <tt>start dialog</tt> - show the dialog that introduces the level
+* <tt>show goal</tt> - show the window that shows you how your solution should look like
+* <tt>hide goal</tt> - hide the goal window to see command line history
+* <tt>show solution</tt> - show the intended solution for the level to compare it with your solution
+* <tt>objective</tt> - show the explanation for the objective again
+* <tt>hint</tt> - show some brief hint text
+* <tt>reset solved</tt> - un-solves all the levels you have solved
+* <tt>help level</tt> - shows the intro message again
+* <tt>exit level</tt> - same as <tt>sandbox</tt>
+* <tt>sandbox</tt> - enters [[Sandbox]] mode
+
+Specific to the [[Sandbox]]:
+* <tt>build level</tt> - enters the [[Level Builder]]
+* <tt>export tree</tt> - gives you a copy-pastable JSON string that someone else can import to get an exact copy of your current environment (though no command history)
+* <tt>import tree</tt> - asks for the pastable JSON string that some else gave you to see an exact copy of their current environment (though no command history)
+* <tt>import level</tt> - loads a level that someone else created and asked you to solve
+
+Specific to the [[Level Builder]]:
+* <tt>define start</tt> - mark the current environment state as the way the level should start and be <tt>reset</tt> to when playing
+* <tt>define goal</tt> - mark the current environment state as the way the level should end up to be solved
+* <tt>define hint</tt> - set the brief hint for people to use when the they stuck
+* <tt>define name</tt> - set a custom name for your level
+* <tt>edit dialog</tt> - set up the introduction dialog that plays at the start of the level to introduce a new concept and explain the objective
+* <tt>finish</tt> - get the copy-pastable JSON string that represents your newly-created level, ready to share with people who want to solve more levels
